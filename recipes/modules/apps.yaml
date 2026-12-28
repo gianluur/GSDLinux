@@ -15,6 +15,7 @@ modules:
         - kde-partitionmanager
         - seahorse
         - ark
+        - kdegraphics-thumbnailers # for dolphin previews
 
   - type: default-flatpaks
     configurations:
